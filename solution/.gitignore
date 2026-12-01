@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (keep .env.example!)
+.env
+.env.*
+!.env.example
+
+# Local Inngest Dev Server state
+.inngest/
+
+# Logs
+*.log
+npm-debug.log*
